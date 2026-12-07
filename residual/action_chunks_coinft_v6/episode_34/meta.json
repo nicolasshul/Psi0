@@ -1,0 +1,9 @@
+{
+  "episode_index": 34,
+  "video": "/export/scratch/a/nshulga/dev/Psi0/third_party/GR00T-WholeBodyControl/outputs/handshake-with-coinft-clean/videos/chunk-000/observation.images.ego_view/episode_000034.mp4",
+  "parquet": "/export/scratch/a/nshulga/dev/Psi0/third_party/GR00T-WholeBodyControl/outputs/handshake-with-coinft-clean/data/chunk-000/episode_000034.parquet",
+  "instruction": "Wait for the person, shake their right hand, and return to rest.",
+  "step_stride": 1,
+  "num_chunks": 583,
+  "split": "train"
+}

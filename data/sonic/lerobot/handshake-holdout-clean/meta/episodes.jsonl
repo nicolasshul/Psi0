@@ -1,0 +1,10 @@
+{"episode_index": 0, "tasks": [0], "length": 799, "dataset_from_index": 1425, "dataset_to_index": 2223, "robot_type": "g1", "instruction": "Wait for the person, shake their right hand, and return to rest."}
+{"episode_index": 1, "tasks": [0], "length": 680, "dataset_from_index": 7544, "dataset_to_index": 8223, "robot_type": "g1", "instruction": "Wait for the person, shake their right hand, and return to rest."}
+{"episode_index": 2, "tasks": [0], "length": 614, "dataset_from_index": 10829, "dataset_to_index": 11442, "robot_type": "g1", "instruction": "Wait for the person, shake their right hand, and return to rest."}
+{"episode_index": 3, "tasks": [0], "length": 611, "dataset_from_index": 12663, "dataset_to_index": 13273, "robot_type": "g1", "instruction": "Wait for the person, shake their right hand, and return to rest."}
+{"episode_index": 4, "tasks": [0], "length": 629, "dataset_from_index": 16021, "dataset_to_index": 16649, "robot_type": "g1", "instruction": "Wait for the person, shake their right hand, and return to rest."}
+{"episode_index": 5, "tasks": [0], "length": 701, "dataset_from_index": 16650, "dataset_to_index": 17350, "robot_type": "g1", "instruction": "Wait for the person, shake their right hand, and return to rest."}
+{"episode_index": 6, "tasks": [0], "length": 895, "dataset_from_index": 17351, "dataset_to_index": 18245, "robot_type": "g1", "instruction": "Wait for the person, shake their right hand, and return to rest."}
+{"episode_index": 7, "tasks": [0], "length": 589, "dataset_from_index": 20072, "dataset_to_index": 20660, "robot_type": "g1", "instruction": "Wait for the person, shake their right hand, and return to rest."}
+{"episode_index": 8, "tasks": [0], "length": 613, "dataset_from_index": 20661, "dataset_to_index": 21273, "robot_type": "g1", "instruction": "Wait for the person, shake their right hand, and return to rest."}
+{"episode_index": 9, "tasks": [0], "length": 601, "dataset_from_index": 21274, "dataset_to_index": 21874, "robot_type": "g1", "instruction": "Wait for the person, shake their right hand, and return to rest."}

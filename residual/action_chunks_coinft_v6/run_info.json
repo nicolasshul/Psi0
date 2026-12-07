@@ -1,0 +1,34 @@
+{
+  "run_dir": "/export/scratch/a/nshulga/dev/Psi0/.runs/finetune/handshake-with-coinft-v6..flow1000.cosine.lr1.0e-04.b64.gpus1.handshake-with-coinft-v6",
+  "ckpt_step": "40000",
+  "data_dir": "/export/scratch/a/nshulga/dev/Psi0/third_party/GR00T-WholeBodyControl/outputs/handshake-with-coinft-clean",
+  "episodes": [
+    2,
+    11,
+    16,
+    19,
+    24,
+    25,
+    26,
+    30,
+    31,
+    32
+  ],
+  "split": "holdout",
+  "holdout_original_episodes": [
+    2,
+    11,
+    16,
+    19,
+    24,
+    25,
+    26,
+    30,
+    31,
+    32
+  ],
+  "instruction": "Wait for the person, shake their right hand, and return to rest.",
+  "stride": 1,
+  "num_inference_steps": 10,
+  "action_layout": "motion_token[0:64] + hand14[64:78]"
+}
